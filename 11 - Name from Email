@@ -1,0 +1,10 @@
+public String nameFromEmail(String email) {
+    String firstname = email.substringBefore('.');
+    String lastname= email.substringBetween('.', '@');
+
+    firstname = firstname.toLowerCase();
+    lastname = lastname.toLowerCase();
+    
+   return firstname.capitalize() + ' ' + lastname.capitalize();
+   
+}
