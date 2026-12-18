@@ -1,5 +1,5 @@
 public Id insertStudent(String name, String email) {
-    Account estudante = new  apxio__student__c();
+    apxio__student__c estudante = new  apxio__student__c();
 
     estudante.Name = name;
     estudante.apxio__Email__c = email;
