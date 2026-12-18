@@ -1,9 +1,7 @@
 public Id insertStudent(String name, String email) {
-    apxio__student__c estudante = new  apxio__student__c();
+    
+    apxio__Student__c estudante = new apxio__Student__c(Name = name, apxio__Email__c = email);
 
-    estudante.Name = name;
-    estudante.apxio__Email__c = email;
-     
     insert estudante;
     return estudante.Id;
 
